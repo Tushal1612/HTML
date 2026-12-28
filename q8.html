@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+</head>
+<body>
+    <form>
+       
+    <fieldset>
+        <legend><b>Registration Form</b></legend>
+       <label for="fname">First Name:</label><br>
+    <input type="text" id="fname" name="fname" placeholder="Enter your first name" required>
+    <br><br>
+
+    <label for="lname">Last Name:</label><br>
+    <input type="text" id="lname" name="lname" placeholder="Enter your last name" required>
+    <br><br>
+
+    <label for="gender">Gender:</label><br>
+    <input type="radio" id="male" name="gender" value="male" required>
+    <label for="male">Male</label><br>
+    <input type="radio" id="female" name="gender" value="female" required>
+    <label for="female">Female</label>
+    <br><br>
+
+   <label for ="learning">Hobbies : </label>
+    <input type="checkbox" id="learning" name="learning" value="learning">
+     <label for="learning">Learning</label>
+     <input type="checkbox" id="reading" name="reading" value="reading">
+     <label for="reading">Reading</label>
+    <br><br>
+
+
+    <label for="textarea">Feedback:</label><br>
+    <textarea id="textarea" name="textarea" placeholder="Enter your feedback" minlength="10" maxlength="200"></textarea>
+    <br><br>
+
+    <button type="submit">Submit</button>
+    </fieldset>
+    </form>
+</body>
+</html>
