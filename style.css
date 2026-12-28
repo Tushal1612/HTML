@@ -1,0 +1,15 @@
+.main{
+    width: 1000px;
+    height: 400px;
+    background-color: rgb(208, 204, 220);
+    font-size: 100px;
+    color:black;
+    text-align: center;
+    font-family: vardana;
+}
+.main:hover{
+    background-color: rgb(10, 7, 174);
+    color:white;
+   font-size: 100px;
+   border: 5px black solid;
+}
